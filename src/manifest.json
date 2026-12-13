@@ -1,0 +1,7 @@
+{
+    "$schema": "",
+    "name" : "LinkVetter",
+    "version" : "0.0.1",
+    "description" : "Secure Browser Extension Against Phishing and Malware",
+    "manifest_version" : 3
+}
